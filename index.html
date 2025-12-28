@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TuMarcaSostenible - Productos Ecoamigables</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Estilo general (limpio y moderno) */
+        body {
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        /* Menú de navegación */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2e7d32; /* Color verde sostenible */
+        }
+
+        .nav-links a {
+            margin-left: 30px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #2e7d32;
+        }
+
+        .cart-icon {
+            font-size: 20px;
+        }
+
+        /* Portada */
+        .hero {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1580910051074-3eb694886505?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            margin-top: 70px; /* Espacio para el menú fixed */
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .btn {
+            padding: 15px 30px;
+            background-color: #2e7d32;
+            color: #fff;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #1b5e20;
+        }
+
+        /* Sección de productos */
+        .products {
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .products h2 {
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #2e7d32;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .product-name {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #2e7d32;
+        }
+
+        /* Sección sobre la marca */
+        .about {
+            padding: 80px 5%;
+            background-color: #fff;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .about-img {
+            flex: 1 1 400px;
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .about-content {
+            flex: 1 1 400px;
+        }
+
+        .about-content h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #2e7d32;
+        }
+
+        .about-content p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* Pie de página */
+        footer {
+            padding: 50px 5%;
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+        }
+
+        /* Responsive para móviles */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; /* O puedes usar un menú hamburguesa para móviles */
+            }
+
+            .hero-content h1 {
+                font-size: 36px;
+            }
+
+            .products h2, .about-content h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Menú de navegación -->
+    <nav>
+        <div class="logo">TuMarcaSostenible</div>
+        <div class="nav-links">
+            <a href="#products">Productos</a>
+            <a href="#about">Sobre Nosotros</a>
+            <a href="#contact">Contacto</a>
+        </div>
+        <div class="cart-icon">🛒</div>
+    </nav>
+
+    <!-- Portada -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Productos Sostenibles para un Futuro Mejor</h1>
+            <p>Elige lo ecoamigable sin sacrificar estilo ni calidad</p>
+            <a href="#products" class="btn">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <!-- Sección de productos -->
+    <section class="products" id="products">
+        <h2>Nuestros Productos</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Bolsa reutilizable" class="product-img">
+                <h3 class="product-name">Bolsa Reutilizable de Lino</h3>
+                <p class="product-price">S/ 49.90</p>
+                <a href="#" class="btn">Agregar al Carrito</a>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1583328558452-023c19d82848?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Envase de vidrio" class="product-img">
+                <h3 class="product-name">Envase de Vidrio Airtight</h3>
+                <p class="product-price">S/ 69.90</p>
+                <a href="#" class="btn">Agregar al Carrito</a>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1565066926126-1a8600227e9f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Escoba de coco" class="product-img">
+                <h3 class="product-name">Escoba de Coco Ecoamigable</h3>
+                <p class="product-price">S/ 29.90</p>
+                <a href="#" class="btn">Agregar al Carrito</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección sobre la marca -->
+    <section class="about" id="about">
+        <img src="https://images.unsplash.com/photo-1535224206242-487f7090b5bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Nuestra misión" class="about-img">
+        <div class="about-content">
+            <h2>Nuestra Misión</h2>
+            <p>Creemos en un consumo consciente y responsable. Todos nuestros productos se elaboran con materiales naturales, biodegradables o reciclados, para reducir el impacto ambiental y promover un estilo de vida sostenible.</p>
+            <p>Trabajamos con artesanos locales para garantizar la calidad y apoyar la economía circular en Perú.</p>
+            <a href="#" class="btn">Conocer Más</a>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer id="contact">
+        <p>TuMarcaSostenible - Calle Ejemplo 123, Lima, Perú</p>
+        <p>Contacto: hola@tumarcasostenible.com.pe | Tel: 912-345-678</p>
+        <p>&copy; 2025 TuMarcaSostenible. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- JavaScript básico para el carrito (solo ejemplo) -->
+    <script>
+        // Ejemplo: Mostrar alerta cuando se agrega un producto al carrito
+        const addToCartButtons = document.querySelectorAll('.product-card .btn');
+        addToCartButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                alert('Producto agregado al carrito!');
+            });
+        });
+    </script>
+</body>
+</html>
